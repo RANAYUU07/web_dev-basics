@@ -1,0 +1,71 @@
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 100%;
+}
+
+   .container  {
+    
+    background: linear-gradient(135deg, #8a2be2, #4169e1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 728px;
+   }
+   .content {
+    text-align: center;
+    background-color: rgba(251, 251, 251, 0.9);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 400px;
+   }
+
+   .logo {
+    /* height: 400px; */
+    width: 150px;
+    object-fit: contain;
+   }
+
+   h1 {
+    color: #de0f0f;
+    margin-bottom: 20px;
+   }
+
+   p{
+    color: #0f1add;
+    margin-bottom: 20px;
+    font-weight: bold;
+   }
+    form{
+    display: flex;
+    flex-direction: column;
+   }
+
+   input[type="email"]{
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    outline: 0;
+   }
+
+   button{
+    padding: 0.5rem;
+    background-color: #8a2be2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    color: rgb(249, 250, 249);
+    font-weight: bolder;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.9);
+   }
+
+   button:hover{
+    background-color: #000000;
+   }
+
+  
